@@ -1,0 +1,75 @@
+* {
+    margin: 5;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: Arial, sans-serif;
+}
+
+
+h1 {
+    font-size: 3rem;           
+    color: #2c3e50;           
+    text-align: center;       
+    text-transform: uppercase; 
+    letter-spacing: 2px;      
+    margin-bottom: 20px;    
+}
+
+#valor-contador {
+    font-size: 50px;        
+    font-weight: bold;       
+    margin: 20px 0;         
+    transition: all 0.3s;    
+    color: black;           
+}
+
+
+p {
+    font-size: 1.2rem;       
+    color: #555;           
+    line-height: 1.6;       
+    text-align: center;      
+    margin-bottom: 10px;    
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    min-height: 100vh; 
+    background-color: #ffffff;
+}
+
+#btnsumar {
+  transform: scale(0.95);
+  opacity: 0.8;
+  box-shadow: 0 4px 15px rgba(243, 229, 80, 0.838);  
+  margin-top: 24px;
+  width: 20%;
+  padding: 15px;
+  background: linear-gradient(135deg, #42dc18, #a29bfe); 
+  border: none;       
+  border-radius: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;    
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+#btnrestar {
+  transform: scale(0.95);
+  opacity: 0.8;
+  box-shadow: 0 4px 15px rgba(237, 73, 68, 0.838);  
+  margin-top: 24px;
+  width: 20%;
+  padding: 15px;
+  background: linear-gradient(135deg, #42dc18, #a29bfe); 
+  border: none;       
+  border-radius: 50px;
+  font-size: 1.1rem;
+  cursor: pointer;    
+  font-weight: bold;
+  letter-spacing: 1px;
+}
